@@ -1,0 +1,91 @@
+.h1{
+	font-size:50px;
+	margin-top:0px;
+}
+.h2{
+	margin-top:-4%;
+	font-size:20px;
+	color:grey;
+}
+.text{
+	text-align:center;
+	margin:0px 10% 0px 10%;
+	border:3px solid black
+}
+.color{
+	background-color:#F2B07E;
+	width:50%;
+	margin:auto;
+	padding:1%;
+	border-radius:10px;
+	margin-top:10px;
+}
+.fieldset{
+	border-color:red;
+}
+.div{
+	width:60%;
+	margin:auto;
+}
+.p{
+	margin-bottom:5px;
+	font-size:20px;
+}
+.p1{
+	margin:0px;
+}
+.p2{
+	padding:5px;
+}
+.p3{
+	margin-top:10px;
+}
+.p4{
+	width:92%;
+	padding:5px;
+}
+.p5{
+	width:43%;
+	padding:5px;
+}
+.p6{
+	width:44%;
+	padding:5px;
+}
+.p7{
+	margin-top:-2%;
+}
+.course{
+	font-size:17px;
+}
+.course2{
+	font-size:18px
+}
+.notice{
+	font-size:15px;
+	color:grey;
+}
+.gardian1{
+	margin-top:5px;
+}
+.gardian2{
+	margin-top:7px;
+}
+.gardian3{
+	margin-top:-3%;
+}
+.class{
+	padding:5px;
+	width:100%;
+}
+.submit{
+	padding:10px;
+}
+.reset{
+	padding:10px;
+	margin-left:10px;
+}
+.class2{
+	text-align:center;
+	font-size:25px;
+}

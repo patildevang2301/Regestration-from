@@ -1,0 +1,141 @@
+<!DOCTYPE html> 
+<html>
+	<head>
+		<title>
+			College Regestration From
+		</title>
+		<link rel="stylesheet" href="college form.css">
+	</head>
+	<body>
+		<div class="text">
+			<b><p class="h1">College Application form</p></b>
+			<p class="h2">Please fill in the college aplication from below if you want to attend our instution. Thank you!</p>
+		</div>
+		<form method="POST" class="color">
+			<fieldset class="fieldset">
+			<legend class="class2">Addimission Form</legend>
+				<div class="div">
+					<p class="p">
+						<b><label for="Name" required class="p1">Name :</label></b>
+					</p>
+					<p class="p1">
+						<input type="text" placeholder="First" class="p2" required>
+						<input type="text" placeholder="Intials" class="p2" required>
+					</p>
+					<p class="p3">
+						<input type="text" placeholder="Middle" class="p2" required>
+						<input type="text" placeholder="Last" class="p2" required>
+					</p>
+				</div>
+				<div class="div">
+					<p class="p">
+						<b><label for="birthday" required >Date of Birth :</label></b>
+					</p>
+					<p class="p1">
+						<input type="date" id="birthday" name="birthday" class="p4" required>
+					</p>
+				</div>
+				<div class="div">
+					<p class="p">
+						<b><label for="Phone" required >Phone :</label></b>
+					</p>
+					<p class="p1">
+						<input type="Phone" id="Phone" name="Phone" placeholder="### ### ####" class="p4" required>
+					</p>
+				</div>
+				<div class="div">
+					<p class="p">
+						<b><label for="address" required >Home Address :</label></b>
+					</p>
+					<p class="p1">
+						<input type="text" id="Address" name="Address" placeholder="Street Address" class="p4" required>
+					</p>
+					<p class="p3">
+						<input type="text" id="Address" name="Address" placeholder="City" class="p5" required>
+						<input list="state" placeholder="state" class="p6" required>
+						<datalist id="state">
+							<option value="Maharashtra">
+							<option value="punjab">
+							<option value="Rajasthan">
+							<option value="Himachal Pradesh">
+							<option value="Gujarat">
+							<option value="Assam">
+							<option value="Bihar">
+							<option value="Chhattisgarh">
+							<option value="Gao">
+							<option value="Jharkhand">
+						</datalist>
+					</p>
+					<p class="p7">
+						<input type="text" id="Address" name="Address" placeholder="ZIP code" class="p5" required>
+						<input list="Country" placeholder="Country" class="p6" required>
+						<datalist id="Country">
+							<option value="India">
+							<option value="China">
+							<option value="Russia">
+							<option value="UAE">
+							<option value="America">
+							<option value="England">
+							<option value="Asutralia">
+							<option value="Sri Lanka">
+							<option value="France">
+							<option value="Japan">
+						</datalist>
+					</p>
+				</div>
+				<div class="div">
+					<p class="p">
+						<b><label for="E-mail" required >E-mail :</label></b>
+					</p>
+					<p class="p1">
+						<input type="text" id="E-mail" placeholder="email" style="width:92%;padding:5px;" required>
+					</p>
+				</div>
+				<div class="div" required>
+					<b><p class="course">Please select the course you would like to attend :</p></b>
+					<p><input type="checkbox" id="course1" name="course1" value="study">
+					<label for="course1" class="course2">course #1<label></p>
+					
+					<p><input type="checkbox" id="course2" name="course2" value="study">
+					<label for="course2" class="course2">course #2<label></p>
+					
+					<p><input type="checkbox" id="course3" name="course3" value="study">
+					<label for="course3" class="course2">course #3<label></p>
+					
+					<p><input type="checkbox" id="course4" name="course4" value="study">
+					<label for="course4" class="course2">course #4<label></p>
+					
+					<p><input type="checkbox" id="course5" name="course5" value="study">
+					<label for="course5" class="course2">course #5<label></p>
+					
+					<p><input type="checkbox" id="course6" name="course6" value="study">
+					<label for="course6" class="course2">course #6<label></p>
+					
+				</div>
+				<div class="div">
+					<p class="notice">
+						<b>IF your are Under 18, please complete the following section</b>
+					</p>
+				</div>
+				<div class="div">
+					<b><label class="course">Name of Parent or Gardian :</label></b>
+					<p class="gardian1"><input for="name" placeholder="First" class="p2"> 
+					<input for="name" placeholder="last" class="p2"></p>
+				</div>
+				<div class="div">
+					<b><label class="course">Home Address(IF different from yours) :</label></b>
+					<p class="gardian2">
+						<input for="name" placeholder="Street Address" class="class"> 
+					</p>
+					<p class="gardian3">
+						<input for="name" placeholder="Street Address2" class="class">
+					</p>
+				</div>
+				<div class="div">
+					<input type="Submit" class="submit">
+					<input type="Reset" class="reset">
+				</div>
+			</fieldset>
+		</form>
+	</body>
+</html>
